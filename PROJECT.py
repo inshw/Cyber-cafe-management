@@ -1,5 +1,5 @@
 import mysql.connector
-mycon=mysql.connector.connect(host='localhost',user='root',passwd='insha',database='cybercafemanagement')
+mycon=mysql.connector.connect(host='localhost',user='root',passwd='i',database='cybercafemanagement')
 
 if mycon.is_connected():
     print('......Successfully Connected !......')
@@ -283,3 +283,4 @@ def opt():
               '        Bye~Bye~')
 
 info()        
+
